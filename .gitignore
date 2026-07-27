@@ -1,0 +1,29 @@
+# Environment variables & secrets
+.env
+
+# n8n persistent data (database, credentials, etc.)
+n8n/
+n8n_data/
+
+# Data directory (logs, CSVs, temp files)
+data/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if scripts use npm)
+node_modules/
+package-lock.json
+
+# Python virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
